@@ -1,0 +1,28 @@
+body {
+    background-color:#fca311;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+h2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#000000;
+}
+
+ul{
+    color:#14213d;
+}
+
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#14213d;
+    font-size: 30px;
+    text-align: left;
+}
+il{
+    text-align:left;
+    font-size: 20px;
+}
